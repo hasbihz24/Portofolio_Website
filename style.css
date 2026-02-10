@@ -1,5 +1,4 @@
 :root {
-    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     --accent-color: #ffd700;
 }
 
@@ -8,26 +7,12 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.navbar {
-    background: var(--primary-gradient) !important;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-}
+
 
 header {
-    background: var(--primary-gradient);
+    background: red;
     position: relative;
     overflow: hidden;
-}
-
-header::after {
-    content: "";
-    position: absolute;
-    width: 200px;
-    height: 200px;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 50%;
-    top: -50px;
-    right: -50px;
 }
 
 .typewriter {
@@ -56,7 +41,6 @@ header::after {
 
 .card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border-radius: 20px;
 }
 
 .card:hover {
@@ -64,31 +48,24 @@ header::after {
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2) !important;
 }
 
-.concept-card {
-    border: 4px solid transparent !important;
-    background: linear-gradient(white, white) padding-box,
-        var(--primary-gradient) border-box;
-}
-
-.footer-social-link {
-    font-size: 1.5rem;
-    margin: 0 15px;
-    transition: color 0.3s;
-    color: white;
-    text-decoration: none;
-}
-
-.footer-social-link:hover {
-    color: var(--accent-color);
-}
-
 .card-image {
     overflow: hidden;
 }
 
+@media (max-width: 768px) {
+    .card-image img {
+        height: 200px;
+    }
+}
+
 .card .card-image img {
     width: 100%;
-    height: 100%;
     object-fit: cover;
     display: block;
+    height: 300px;
+    object-position: top;
+}
+
+#about {
+    background-color: #dadcdd;
 }

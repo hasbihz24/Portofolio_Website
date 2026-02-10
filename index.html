@@ -11,16 +11,14 @@
 </head>
 
 <body id="body">
-    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#"><i class="bi bi-code-square me-2"></i>HASBI.H</a>
+            <a class="navbar-brand fw-bold" href="#"></i>HASBI HAWARIZMI</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-center">
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                     <li class="nav-item">
                         <button class="btn btn-sm btn-outline-light ms-lg-3" onclick="toggleDarkMode()">
                             <i class="bi bi-moon-stars-fill" id="mode-icon"></i>
@@ -31,49 +29,42 @@
         </div>
     </nav>
 
-    <header id="home" class="text-white py-5 text-center shadow-lg">
+    <header id="home" class="text-white py-1 text-center shadow-lg">
         <div class="container py-5">
             <h1 class="display-2 fw-bold mb-3">Hasbi Hawarizmi</h1>
             <p class="lead mb-4">I am a <span id="typewriter" class="typewriter"></span></p>
-            <p class="px-md-5 mx-md-5 opacity-75">
-                Transforming complex logic into stable, high-performance applications.
-                Mentored 50+ students in C# and improved code compliance by 70%.
-            </p>
         </div>
     </header>
 
     <section id="projects" class="py-5">
         <div class="container">
-            <h2 class="text-center mb-5 fw-bold"><span class="border-bottom border-primary border-4">Featured
-                    Work</span></h2>
-            <div class="row g-4">
+            <h2 class="text-center mb-3 fw-bold">Featured
+                Work</h2>
+            <p class="px-md-5 mx-md-5 opacity-75 justify-content-center text-center mb-4">
+                here are some of my recent projects that showcase my skills and expertise in software development.
+            </p>
+            <div class="row g-4 mt-4">
                 <div class="col-md-6">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-header bg-primary text-white py-3">
-                            <i class="bi bi-phone me-2"></i> Mobile Development
-                        </div>
+                    <div class="card h-100 border-1 shadow-sm overflow-hidden">
                         <div class="card-image">
-                            <img src="img/skillhub.png">
+                            <img class="card-img-top w-100 border-bottom border-secondary-subtle" src="img/skillhub.png"
+                                alt="SkillHub">
                         </div>
                         <div class="card-body">
                             <h5 class="card-title fw-bold">SkillHub</h5>
-                            <h6 class="text-muted mb-3">Kotlin • MVVM • JUnit</h6>
                             <p class="card-text">An Android application for skill development and learning management.
                             </p>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-6">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <div class="card-header bg-success text-white py-3">
-                            <i class="bi bi-globe me-2"></i> Web Development
-                        </div>
+                    <div class="card h-100 border-1 shadow-sm overflow-hidden">
                         <div class="card-image">
-                            <img src="img/hibund.png">
+                            <img class="card-img-top w-100 border-bottom border-secondary-subtle" src="img/hibund.png"
+                                alt="Hibund">
                         </div>
                         <div class="card-body">
                             <h5 class="card-title fw-bold">HiBund</h5>
-                            <h6 class="text-muted mb-3">React.js • Node.js • Tailwind</h6>
                             <p class="card-text">A responsive web application for managing and sharing educational
                                 resources for new mother and first pregnancy.</p>
                         </div>
@@ -87,10 +78,8 @@
         <div class="container">
             <div class="row justify-content-center text-center">
                 <div class="col-md-8">
-                    <div class="p-5 concept-card rounded shadow-lg h-100">
-                        <i class="bi bi-mortarboard-fill display-4 text-primary mb-3"></i>
+                    <div class="p-5 concept-card h-100">
                         <h4 class="fw-bold text-dark">About Me</h4>
-                        <hr class="mx-auto w-25 border-primary border-2 opacity-100">
                         <p class="text-dark">Software Developer focused on code quality and system stability, with a
                             proven track record of mentoring 50 students in C# and OOP implementation. Proficient in
                             complex debugging and logic optimization, leading to a 70% increase in code standard
@@ -102,16 +91,13 @@
         </div>
     </section>
 
-    <footer class="py-5 mt-auto bg-dark text-white">
+    <footer class="py-2 bg-dark">
         <div class="container text-center">
-            <div class="mb-4">
-                <a href="https://www.linkedin.com/in/hasbi-hawarizmi/?skipRedirect=true" class="footer-social-link"><i
-                        class="bi bi-linkedin"></i></a>
-                <a href="https://github.com/hasbihz24" class="footer-social-link"><i class="bi bi-github"></i></a>
-                <a href="mailto:hasbihz24@gmail.com" class="footer-social-link"><i class="bi bi-envelope-heart"></i></a>
-            </div>
-            <h5 class="fw-bold text-uppercase mb-3">Hasbi Hawarizmi</h5>
-            <p class="small text-secondary mt-2">© 2026 Portfolio</p>
+            <p class="text-white mb-0 small">
+                © 2026 Hasbi Hawarizmi | Designed with
+                <i class="bi bi-heart-fill text-danger mx-1"></i>
+                using Bootstrap
+            </p>
         </div>
     </footer>
 

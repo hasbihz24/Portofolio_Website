@@ -1,10 +1,5 @@
-/**
- * Hasbi Hawarizmi Portfolio Logic
- */
-
-// 1. Typewriter Effect
 const textElement = document.getElementById("typewriter");
-const words = ["Software Developer", "C# Expert", "Mobile Developer", "IT Teacher"];
+const words = ["Software Developer", "C# Expert", "Mobile Developer", "Teacher"];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
